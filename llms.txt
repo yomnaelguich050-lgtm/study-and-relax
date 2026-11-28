@@ -1,0 +1,9 @@
+# Serene Mind
+> Educational wellness site for students: Pomodoro study timer, breathing exercises, psychology and philosophy articles, and a wellness shop in Tunisia.
+
+## Main sections
+- [Home](https://sweet-bavarois-a1ec05.netlify.app/): presentation of Serene Mind
+- [Study timer](https://sweet-bavarois-a1ec05.netlify.app/#timer): 25/5 Pomodoro timer
+- [Articles](https://sweet-bavarois-a1ec05.netlify.app/#mind): psychology and philosophy
+- [Relaxation](https://sweet-bavarois-a1ec05.netlify.app/#relaxation): breathing and tension release
+- [Contact](https://sweet-bavarois-a1ec05.netlify.app/#contact): Instagram and WhatsApp

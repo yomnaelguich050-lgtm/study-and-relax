@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /admin
+Sitemap: https://sweet-bavarois-a1ec05.netlify.app/sitemap.xml
